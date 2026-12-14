@@ -12,6 +12,7 @@ PDF sách Hán (scan) ──► Bước 1: OCR ──► .txt chữ Hán ──�
 | `1_ocr_paddle.ipynb` | Bước 1 bằng **PaddleOCR-VL** (Baidu) |
 | `download_erax_model.ipynb` | Tải riêng EraX từ Hugging Face khi online, không cần GPU |
 | `2_dich_han_viet.ipynb` | Bước 2: dịch Dataset TXT bằng EraX trên L4 offline |
+| `2_dich_qwen35_27b.ipynb` | Bước 2 bằng **Qwen3.5-27B** (attach Kaggle Model `qwen-lm/qwen-3-5`) trên 1× Kaggle RTX 6000 Blackwell (96 GB), backend vLLM |
 | `PROBLEM.md` | Mô tả bài toán: input / output của từng bước |
 | `FLOW.md` | Giải thích từng bước notebook làm gì + gợi ý các cách làm khác |
 
